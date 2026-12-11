@@ -7,8 +7,8 @@ Base de templates, instruções e verificações para iniciar projetos com desen
 Use **Use this template** no GitHub, ou copie o conteúdo para um novo repositório. Para estudar/manter esta base:
 
 ```bash
-git clone https://github.com/JoaoCampista/sdlc-template.git
-cd sdlc-template
+git clone https://github.com/Brennerodrigues/SDLC-template.git
+cd SDLC-template
 bash scripts/setup.sh
 make check
 claude
